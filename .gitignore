@@ -1,0 +1,10 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env*
+.netlify/
+public/models/*.wasm
+public/models/*.mjs
+evidence/*.png

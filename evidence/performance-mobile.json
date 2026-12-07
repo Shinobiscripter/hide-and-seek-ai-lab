@@ -1,0 +1,14 @@
+{
+  "samples": 163,
+  "wallMs": 3015.299999999907,
+  "meanFps": 54.05763937253508,
+  "p95FrameMs": 16.799999999999727,
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "renderer": "Chromium headless SwiftShader",
+  "map": "Ramp Arena",
+  "quality": "high",
+  "note": "3-second smoke measurement, not a target-device benchmark"
+}

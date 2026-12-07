@@ -1,0 +1,7 @@
+{
+  "tested": true,
+  "reset": true,
+  "stepSeconds": 0.1,
+  "observationSize": 48,
+  "trained": false
+}

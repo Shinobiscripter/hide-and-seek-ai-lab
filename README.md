@@ -20,7 +20,7 @@ npm run build
 npm run preview
 ```
 
-`dist/` is the production output. `prebuild` and `predev` copy the exact installed ONNX runtime assets to `public/models/`. Keep the lockfile; do not mix runtime JS and WASM versions.
+`dist/` is the production output. Vite bundles the exact installed ONNX runtime and WASM asset; they load only when importing a policy. Keep the lockfile so the runtime versions match.
 
 ## Experiment
 

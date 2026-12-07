@@ -1,0 +1,52 @@
+{
+  "unit": {
+    "passed": 28,
+    "failed": 0
+  },
+  "browser": {
+    "startTime": "2026-12-07T06:38:07.104Z",
+    "duration": 49150.248999999996,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "matches": {
+    "count": 9,
+    "hiderWins": 0,
+    "seekerWins": 9
+  },
+  "training": {
+    "performed": false,
+    "inferenceFixture": "tests/fixtures/constant-action.onnx"
+  },
+  "productionBuild": true,
+  "performance_desktop": {
+    "samples": 152,
+    "wallMs": 3029.2,
+    "meanFps": 50.178264888419385,
+    "p95FrameMs": 16.800000000000182,
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "renderer": "Chromium headless SwiftShader",
+    "map": "Ramp Arena",
+    "quality": "high",
+    "note": "3-second smoke measurement, not a target-device benchmark"
+  },
+  "performance_mobile": {
+    "samples": 163,
+    "wallMs": 3015.299999999907,
+    "meanFps": 54.05763937253508,
+    "p95FrameMs": 16.799999999999727,
+    "viewport": {
+      "width": 412,
+      "height": 839
+    },
+    "renderer": "Chromium headless SwiftShader",
+    "map": "Ramp Arena",
+    "quality": "high",
+    "note": "3-second smoke measurement, not a target-device benchmark"
+  }
+}

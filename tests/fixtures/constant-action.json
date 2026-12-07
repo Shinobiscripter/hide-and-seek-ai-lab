@@ -1,0 +1,9 @@
+{
+  "contract": "hsl-v1",
+  "name": "Integration test fixture \u2014 NOT TRAINED",
+  "description": "Deterministic constant action to verify ONNX execution; no learned weights.",
+  "training": "test-fixture",
+  "algorithm": "none",
+  "trainingSteps": 0,
+  "evaluation": "Tests inference only. Not a playable trained controller."
+}

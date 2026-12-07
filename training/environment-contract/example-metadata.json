@@ -1,0 +1,9 @@
+{
+  "contract": "hsl-v1",
+  "name": "Your policy name",
+  "description": "Replace with the actual policy provenance.",
+  "training": "unverified",
+  "algorithm": "unspecified",
+  "trainingSteps": 0,
+  "evaluation": "No training or evaluation has been performed."
+}
