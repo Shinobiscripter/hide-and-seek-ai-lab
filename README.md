@@ -1,6 +1,6 @@
 # Hide & Seek AI Lab
 
-An original, editable browser-based 3D multi-agent hide-and-seek experiment. Built for Abel / Abool.
+An original, editable browser-based 3D multi-agent hide-and-seek experiment. Built by Abool with the assistance of chatgpt.
 
 **The default agents are heuristics, not trained neural networks.** The application can load a compatible ONNX model and execute genuine local inference. No pretrained hide-and-seek policy is included.
 
